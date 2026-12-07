@@ -7,40 +7,4 @@
                  print("leer opcion")
                  print("precio producto")
  ValueError: print("codigo producto")
-                             print("nombre producto")
-                             print("categoria producto")
-                             print("marca producto")(float)
-                             print("peso kilogramos")(True/False)
-                             print("es importado")(True/False)
-                             print("es para cachorro")(True/False)
-                             print("precio producto")
-                             print("unidades producto")
-                             def if_else():
-                                 if True/False:
-                                     print("buscar codigo producto")
-                                 else:
-                                     print("eliminar producto")
-                                     print("codigo producto")
-                                     print("nombre producto")
-                                     print("categoria producto")
-                                     print("marca producto")(float)
-                                     print("peso kilogramos")(True/False)
-                                     print("es importado")(True/False)
-                                     print("es para cachorro")(True/False)
-                                     print("precio producto")
-                                     print("unidades producto")
-                                         if True/False:
-                                             print("buscar codigo producto")(if)
-                                             print("eliminar producto")(else)
-                                             try:
-                                                 print("codigo producto")
-                                                 print("nombre producto")
-                                                 print("categoria producto")
-                                                 print("marca producto")(float)
-                                                 print("peso kilogramos")(True/False)
-                                                 print("es importado")(True/False)
-                                                 print("es para cachorro")(True/False)
-                                                 print("precio producto")
-                                                 print("unidades producto")
-                                             except ValueError:
-                                                 print("Error: Valor no válido")
+                             
