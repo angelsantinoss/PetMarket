@@ -4,7 +4,4 @@
                  print("busqueda precio")(True/False)
                  print("leer opcion")
                  print("actualizar precio")(True/False)
-                 print("leer opcion")
-                 print("precio producto")
- ValueError: print("codigo producto")
-                             
+              
